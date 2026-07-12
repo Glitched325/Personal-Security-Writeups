@@ -1,14 +1,14 @@
 # Cap - HTB Writeup
 
 
-## Goal
+## GOAL
 
 
 Deduce the vulnerability, exploit it to gain access, then escalate privilege
 
 ---
 
-## Steps
+## STEPS
 
 
 first i run an nmap scan, and notice 3 ports: http, ftp, and ssh. After that, i check on the http site and see im logged

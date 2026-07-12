@@ -1,8 +1,8 @@
 # Cap - HTB Writeup
 
----
 
 ## Goal
+
 
 Deduce the vulnerability, exploit it to gain access, then escalate privilege
 
@@ -10,7 +10,6 @@ Deduce the vulnerability, exploit it to gain access, then escalate privilege
 
 ## Steps
 
----
 
 first i run an nmap scan, and notice 3 ports: http, ftp, and ssh. After that, i check on the http site and see im logged
 as "Nathan". Then i browse around, realizing "Security Snapshot" allows me to download capture files, trying the first
@@ -36,3 +35,5 @@ python -c 'import os; os.setuid(0); os.execl("/bin/sh", "sh")'
 ```
 
 using that, i managed to get root access, and got the final flag within root.txt.
+
+---
